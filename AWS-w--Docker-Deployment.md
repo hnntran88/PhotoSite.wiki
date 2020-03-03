@@ -2,7 +2,10 @@
 **Project**: Deploy Rails application using Docker on an Ubuntu EC2 server <br>
 **Youtube URL**: <br>
 **Docker Container**: <br>
-* Install docker: 
+* Install docker
 * Using git clone to pull the application from GitHub
 * Building the docker image
-  * ABC
+ * Create the Dockerfile
+ * Create an empty Gemfile.lock to build our Dockerfile
+ * Provide an entrypoint script: entrypoint.sh
+ * Build project using Docker compose
