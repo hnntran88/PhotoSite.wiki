@@ -16,6 +16,9 @@
 ## Bad connection to Postgresql
 <img src="https://i.ibb.co/zf2VQvS/Screen-Shot-2020-03-03-at-12-02-40-AM.png" alt="Screen-Shot-2020-03-03-at-12-02-40-AM" border="0">
 
+## Unable to create the database
+<img src="https://i.ibb.co/pQPBH6H/Screen-Shot-2020-03-03-at-12-08-05-AM.png" alt="Screen-Shot-2020-03-03-at-12-08-05-AM" border="0">
+
 # 4) Youtube URL:
 
 # 5) Special ISSUE 1:
