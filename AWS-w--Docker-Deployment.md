@@ -11,6 +11,8 @@
  * Build project using Docker compose
 
 # 2) Demonstration:
+## Using docker to deploy the application
+<img src="https://i.ibb.co/qp0bSSg/Screen-Shot-2020-03-03-at-2-09-03-AM.png" alt="Screen-Shot-2020-03-03-at-2-09-03-AM" border="0">
 
 # 3) Issue:
 ## Bad connection to Postgresql
