@@ -9,3 +9,13 @@
  * Create an empty Gemfile.lock to build our Dockerfile
  * Provide an entrypoint script: entrypoint.sh
  * Build project using Docker compose
+
+# 2) Demonstration:
+
+# 3) Issue:
+
+# 4) Youtube URL:
+
+# 5) Special ISSUE 1:
+
+# 6) Special ISSUE 2:
