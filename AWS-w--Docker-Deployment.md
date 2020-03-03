@@ -33,6 +33,9 @@
 # 5) Special ISSUE 1:
 * Using CLI command to export EC2 instance to S3 bucket list.
 * We need a JSON file that contains the required information to run the export command.
+* Cost: depend on size of data and access frequency.
 
 # 6) Special ISSUE 2:
-* Assign a Public IPv4 or IPv6 to an instance
+* With Elastic IPs, we can allocate an IP address and assign to an instance.
+* Set up a site and update DNS A Records to point to the Elastic IPs.
+* Cost: free but Amazon will charge for each EIP that we reserve and do not use, or we remap an EIP more than 100 times per month.
