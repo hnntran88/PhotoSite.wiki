@@ -25,7 +25,11 @@
 <img src="https://i.ibb.co/pQPBH6H/Screen-Shot-2020-03-03-at-12-08-05-AM.png" alt="Screen-Shot-2020-03-03-at-12-08-05-AM" border="0">
 
 # 4) Youtube URL:
+[https://youtu.be/TtdcAl6e8Nw](https://youtu.be/TtdcAl6e8Nw)
 
 # 5) Special ISSUE 1:
+* Using CLI command to export EC2 instance to S3 bucket list.
+* We need a JSON file that contains the required information to run the export command.
 
 # 6) Special ISSUE 2:
+* Assign a Public IPv4 or IPv6 to an instance
