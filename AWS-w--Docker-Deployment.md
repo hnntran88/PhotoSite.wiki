@@ -1,6 +1,6 @@
 # 1) Intro and Purpose:
 **Project**: Deploy Rails application using Docker on an Ubuntu EC2 server <br>
-**Youtube URL**: <br>
+**Youtube URL**: [https://youtu.be/TtdcAl6e8Nw](https://youtu.be/TtdcAl6e8Nw) <br>
 **Docker Container**: <br>
 * Install docker
 * Using git clone to pull the application from GitHub
