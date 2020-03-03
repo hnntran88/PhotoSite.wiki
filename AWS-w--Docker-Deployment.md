@@ -11,6 +11,9 @@
  * Build project using Docker compose
 
 # 2) Demonstration:
+## Docker application into image
+<img src="https://i.ibb.co/nbpz4Vd/Screen-Shot-2020-03-03-at-2-13-17-AM.png" alt="Screen-Shot-2020-03-03-at-2-13-17-AM" border="0">
+
 ## Using docker to deploy the application
 <img src="https://i.ibb.co/qp0bSSg/Screen-Shot-2020-03-03-at-2-09-03-AM.png" alt="Screen-Shot-2020-03-03-at-2-09-03-AM" border="0">
 
