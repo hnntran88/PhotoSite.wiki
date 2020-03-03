@@ -11,6 +11,9 @@
  * Build project using Docker compose
 
 # 2) Demonstration:
+## Using git to clone the rails application on GitHub
+<img src="https://i.ibb.co/fYHvpdX/Screen-Shot-2020-03-03-at-2-52-31-AM.png" alt="Screen-Shot-2020-03-03-at-2-52-31-AM" border="0">
+
 ## Docker application into image
 <img src="https://i.ibb.co/nbpz4Vd/Screen-Shot-2020-03-03-at-2-13-17-AM.png" alt="Screen-Shot-2020-03-03-at-2-13-17-AM" border="0">
 
