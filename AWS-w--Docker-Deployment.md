@@ -13,6 +13,8 @@
 # 2) Demonstration:
 
 # 3) Issue:
+## Bad connection to Postgresql
+<img src="https://i.ibb.co/zf2VQvS/Screen-Shot-2020-03-03-at-12-02-40-AM.png" alt="Screen-Shot-2020-03-03-at-12-02-40-AM" border="0">
 
 # 4) Youtube URL:
 
